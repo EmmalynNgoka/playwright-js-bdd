@@ -1,0 +1,4 @@
+export const users = [
+  { email: 'testuser@test.com', password: 'Password123!' },
+  { email: 'not-an-email', password: 'Password123!' }
+];
